@@ -10,9 +10,9 @@ screen.
 |Start.rb| <- |TTFont.so|
 ----------    -----------
     |
-------------
-| Platform |
-------------
+-----------------
+| Game Platform |
+-----------------
 ```
 
 This projects compiles a runtime binary called `TTFont.so` and it's loaded using `load_native` by `Start.rb`.
