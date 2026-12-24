@@ -45,3 +45,7 @@ rake
 ### Reference Documentation
 
 + [Graphics Subsystem](https://github.com/ralph-builds-exe/TTFont/blob/stable/Docs/Graphics-Subsystem.md)
+
+### Screenshot
+
+![Text](https://i.imgur.com/1MiAsAO.png)
